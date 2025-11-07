@@ -23,7 +23,7 @@
 <body>
 
 <div class="container">
-    <h2>My To-Do List</h2>
+    <h2> Welcome to My Mini-TODO-List App !</h2>
 
     <form method="POST" action="">
         <input type="text" name="task" placeholder="Enter your task...">
